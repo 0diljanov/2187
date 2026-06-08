@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#1b2330" />
+  <title>2187 — powers of three</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand">
+        <h1>2187</h1>
+        <p class="tag">Merge equal tiles. <b>3 + 3 = 9</b>. Reach <b>2187</b>.</p>
+      </div>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">Best</span>
+          <span id="best">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <button id="new-game" class="btn">New game</button>
+      <span class="hint">Arrows / WASD / swipe</span>
+    </div>
+
+    <section id="board" class="board">
+      <div id="grid" class="grid"></div>
+      <div id="tiles" class="tiles"></div>
+
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title"></h2>
+        <div id="overlay-actions" class="overlay-actions"></div>
+      </div>
+    </section>
+
+    <section class="board-side">
+      <h3>Leaderboard</h3>
+      <ol id="leaderboard" class="leaderboard">
+        <li class="muted">Loading…</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
