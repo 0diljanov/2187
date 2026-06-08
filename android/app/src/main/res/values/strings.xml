@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Game by Odiljanov</string>
+    <string name="title_activity_main">Game by Odiljanov</string>
+    <string name="package_name">com.odiljanov.game2187</string>
+    <string name="custom_url_scheme">com.odiljanov.game2187</string>
+</resources>

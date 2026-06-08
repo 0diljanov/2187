@@ -1,4 +1,8 @@
 'use strict';
+const API_BASE = (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())
+  ? 'https://game-2187.onrender.com'
+  : '';
+
 
 /* =============================================================================
  * UI layer: rendering, input handling, and the leaderboard.
@@ -186,7 +190,7 @@ function buildSubmitForm() {
 }
 
 async function submitScore(name, score, bestTile) {
-  const res = await fetch('/api/scores', {
+  const res = await fetch(API_BASE + '/api/scores', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ name, score, bestTile }),
@@ -197,7 +201,7 @@ async function submitScore(name, score, bestTile) {
 
 async function loadLeaderboard() {
   try {
-    const res = await fetch('/api/scores?limit=10');
+    const res = await fetch(API_BASE + '/api/scores?limit=10');
     if (!res.ok) throw new Error('load failed');
     const rows = await res.json();
     renderLeaderboard(rows);
