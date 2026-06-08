@@ -5,7 +5,7 @@
  * Talks to the engine in game.js only through the Game instance.
  * ========================================================================== */
 
-const { SIZE, GOAL } = window.GAME_CONST;
+
 
 const boardEl = document.getElementById('board');
 const tilesEl = document.getElementById('tiles');
