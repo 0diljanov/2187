@@ -1,17 +1,17 @@
 'use strict';
 
 /* =============================================================================
- * 2187 — a 2048-style game on powers of three.
+ * Game by Odiljanov — a 2048-style game on powers of three.
  *
  * Tiles start at 3. Two equal tiles merge into the tripled value:
- *   3 + 3 = 9,  9 + 9 = 27,  27 + 27 = 81, ...  goal: 2187 (3^7).
+ *   3 + 3 = 9,  9 + 9 = 27,  27 + 27 = 81, ...  goal: 177147 (3^11).
  *
  * The engine below is a compact take on the classic sliding-tile algorithm,
  * with tile objects so the UI can animate slides and merges.
  * ========================================================================== */
 
 const SIZE = 4;          // board is SIZE x SIZE
-const GOAL = 2187;       // 3^7 — the winning tile
+const GOAL = 177147;     // 3^11 — the winning tile
 const START_TILES = 2;   // tiles placed at the start of a game
 
 // ---------------------------------------------------------------------------

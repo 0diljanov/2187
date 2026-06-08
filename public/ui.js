@@ -16,7 +16,7 @@ const overlayTitle = document.getElementById('overlay-title');
 const overlayActions = document.getElementById('overlay-actions');
 const leaderboardEl = document.getElementById('leaderboard');
 
-const BEST_KEY = 'game2187-best';
+const BEST_KEY = 'game177147-best';
 let bestScore = Number(localStorage.getItem(BEST_KEY)) || 0;
 let scoreSubmitted = false;
 
@@ -163,12 +163,12 @@ function buildSubmitForm() {
   input.type = 'text';
   input.placeholder = 'Your name';
   input.maxLength = 20;
-  input.value = localStorage.getItem('game2187-name') || '';
+  input.value = localStorage.getItem('game177147-name') || '';
 
   const send = button('Save score', async () => {
     send.disabled = true;
     const name = input.value.trim() || 'Anonymous';
-    localStorage.setItem('game2187-name', name);
+    localStorage.setItem('game177147-name', name);
     try {
       await submitScore(name, game.score, game.bestTile);
       scoreSubmitted = true;
